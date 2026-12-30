@@ -7,7 +7,7 @@
 ENICarthage · Tunis, Tunisia<br>
 **Seeking a final-year internship (PFE) in AI from February 2027**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F3A5F?style=for-the-badge)](https://linkedin.com/in/eyaajmii)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1F3A5F?style=for-the-badge)](https://www.linkedin.com/in/eya-ajmi-a3892b286/)
 [![Email](https://img.shields.io/badge/Email-1F3A5F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eya.ajmi@enicar.ucar.tn)
 
 </div>
