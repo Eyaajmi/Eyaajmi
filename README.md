@@ -19,7 +19,7 @@ with a software engineering background in Python and Java.
 
 ### [Data Analyst Agent](https://github.com/Eyaajmi/data-analyst-agent)
 Answers natural-language questions about CSV files by generating pandas code,
-executing it in a sandbox with timeouts, and self-correcting. Evaluated on 51 questions.
+executing it in a separate subprocess with timeouts with timeouts, and self-correcting. Evaluated on 51 questions.
 `Python` `pandas` `Ollama` `Qwen2.5` `Streamlit`
 
 ### [Intelligent Knowledge Agent](https://github.com/Eyaajmi/intelligent-knowledge_agent)
