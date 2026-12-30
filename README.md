@@ -35,7 +35,7 @@ with a software engineering background in Python and Java.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>Smart Healthcare Platform</h3>
+<h3><a href="https://github.com/Eyaajmi/smarthealthcare">Smart Healthcare Platform</a></h3>
 <p>Four microservices using SOAP, REST, GraphQL and gRPC behind a secured gateway. <i>Private repository.</i></p>
 <p><code>Spring Boot</code> <code>Angular</code> <code>PostgreSQL</code></p>
 </td>
